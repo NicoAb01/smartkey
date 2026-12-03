@@ -1,0 +1,6 @@
+{
+  "name": "SmartKey",
+  "description": "Extensión simulada de navegador para generar contraseñas seguras y mnemotécnicas sobre autos, motos y fútbol, con atajos de teclado y asistencia de IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
